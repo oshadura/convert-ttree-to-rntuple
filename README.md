@@ -1,4 +1,4 @@
-# AGC TTree → RNTuple Conversion
+# TTree → RNTuple Conversion
 
 Converts NanoAOD datasets from TTree to RNTuple format, reading inputs
 from a [coffea FilesetSpec](https://coffeateam.github.io/coffea/) JSON and
